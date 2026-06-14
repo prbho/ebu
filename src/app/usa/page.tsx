@@ -72,7 +72,7 @@ const ErrandboyUSAPage = () => {
     {
       icon: DollarSign,
       title: "Save 30-50%",
-      description: "Compared to local Nigerian prices",
+      description: "Compared to alternative local market costs",
     },
     {
       icon: ClipboardCheck,
@@ -177,18 +177,18 @@ const ErrandboyUSAPage = () => {
             >
               <Badge className="bg-red-600 text-white border-none mb-6 text-sm">
                 <Globe className="w-4 h-4 mr-1" />
-                USA to Nigeria Vehicle Imports
+                USA Vehicle Sourcing & Export Support
               </Badge>
 
               <h1 className="text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">
-                Your Trusted Bridge to{" "}
-                <span className="text-red-500">American Cars</span>
+                Your premium U.S. vehicle sourcing partner for international
+                buyers.
               </h1>
 
               <p className="text-xl text-gray-200 mb-8 leading-relaxed max-w-2xl">
-                Import quality vehicles from the United States to Nigeria. Save
-                30-50% compared to local prices with our complete, stress-free
-                service.
+                Access auction-ready American vehicles with professional
+                bidding, inspection, and shipping coordination from our
+                Texas-based team.
               </p>
 
               {/* CTA Buttons */}
@@ -333,8 +333,7 @@ const ErrandboyUSAPage = () => {
               Why Import with Errandboy USA?
             </h2>
             <p className="text-xl text-gray-600">
-              We make USA vehicle imports simple, safe, and incredibly
-              cost-effective
+              We make U.S. vehicle sourcing simple, safe, and cost-effective.
             </p>
           </motion.div>
 
@@ -376,10 +375,11 @@ const ErrandboyUSAPage = () => {
             className="text-center max-w-3xl mx-auto mb-16"
           >
             <h2 className="text-2xl md:text-3xl font-bold mb-6 text-gray-800">
-              Most Imported Vehicles
+              Featured Auction Vehicles
             </h2>
             <p className="text-xl text-gray-600">
-              Discover what Nigerians are importing from the USA
+              Curated U.S. inventory for buyers seeking reliable premium
+              vehicles.
             </p>
           </motion.div>
 
@@ -500,7 +500,7 @@ const ErrandboyUSAPage = () => {
                   <Mail className="w-5 h-5 text-red-600" />
                 </div>
                 <div>
-                  <p className="font-semibold">import@errandboynigeria.com</p>
+                  <p className="font-semibold">import@errandboyusa.com</p>
                 </div>
               </div>
               <div className="flex items-center gap-3">

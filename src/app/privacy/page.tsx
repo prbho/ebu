@@ -1,9 +1,8 @@
-/* eslint-disable */
-
 "use client";
 
 import React from "react";
 import { motion } from "framer-motion";
+import type { LucideIcon } from "lucide-react";
 import {
   Shield,
   Lock,
@@ -445,7 +444,7 @@ const Section = ({
   children,
 }: {
   title: string;
-  icon: any;
+  icon: LucideIcon;
   children: React.ReactNode;
 }) => (
   <motion.div

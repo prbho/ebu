@@ -7,19 +7,27 @@ import Link from "next/link";
 
 export default function ServicesPage() {
   return (
-    <main className="bg-white text-gray-800">
+    <main className="bg-white text-slate-900">
       {/* Hero */}
-      <section className="relative h-[20vh] flex items-center justify-center">
-        <div className="relative z-10 text-center px-4">
-          <h1 className="text-3xl md:text-5xl font-bold mb-4">Our Services</h1>
-          <p className="text-lg">
-            Professional solutions, personalized for you.
+      <section className="relative overflow-hidden bg-slate-950 py-24">
+        <div className="absolute inset-0 opacity-30 bg-[radial-gradient(circle_at_top_left,_rgba(248,250,252,0.25),_transparent_35%)]" />
+        <div className="container mx-auto px-4 relative z-10 text-center">
+          <p className="text-sm uppercase tracking-[0.3em] text-slate-400 mb-4">
+            Core solutions for U.S. vehicle procurement and auction support
+          </p>
+          <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">
+            Services built for confident American vehicle sourcing.
+          </h1>
+          <p className="mx-auto max-w-2xl text-base leading-8 text-slate-300">
+            From vehicle procurement and auction bidding to logistics and
+            concierge support, our U.S.-based team delivers a premium,
+            transparent process.
           </p>
         </div>
       </section>
 
       {/* Service Cards */}
-      <section className="py-20 px-4 mx-auto max-w-5xl">
+      <section className="py-20 px-4 mx-auto max-w-7xl">
         <div className="grid md:grid-cols-2 gap-8">
           {serviceData.map((service, index) => (
             <motion.div

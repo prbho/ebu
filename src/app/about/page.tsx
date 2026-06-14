@@ -4,19 +4,20 @@ import React from "react";
 import { Shield, Target, Heart, Star } from "lucide-react";
 import { motion } from "framer-motion";
 import Image from "next/image";
+import Link from "next/link";
 
 const founders = [
   {
     name: "MURITALA MOHAMMED",
     title: "CEO & Co-Founder",
     image: "/images/mm.png",
-    bio: "With experience in logistics and customer service, Muritala envisioned Errandboy Nigeria as the bridge between convenience and quality service solutions. His leadership drives the company's mission to simplify lives.",
+    bio: "With deep roots in logistics and customer service, Muritala leads Errandboy USA with a vision for premium, dependable support in U.S. vehicle sourcing and travel coordination.",
   },
   {
     name: "FATIMOH MOHAMMED",
     title: "COO & Co-Founder",
     image: "/images/fati.png",
-    bio: "Fatimoh's expertise in operations and her passion for community support ensure seamless service delivery. She champions the company's trust culture, reliability, and personalized care.",
+    bio: "Fatimoh's operational expertise and commitment to hospitality ensure our airport pickup and concierge services deliver seamless, client-first experiences.",
   },
 ];
 
@@ -54,32 +55,29 @@ const ErrandBoyAboutPage = () => {
         >
           <div className="max-w-5xl mx-auto">
             <h1 className="text-3xl md:text-5xl font-bold text-gray-800 mb-6">
-              Who is Errandboy Nigeria?
+              Who is Errandboy USA?
             </h1>
             <div className="space-y-6 text-lg text-gray-600 leading-relaxed">
               <p>
-                Errandboy Nigeria is your ultimate convenience partner, designed
-                to ease everyday tasks in a fast-paced world. Whether you are a
-                busy professional, a parent, a nursing mother, or a senior
-                needing assistance, Errandboy Nigeria delivers reliable,
-                efficient services tailored to your needs.
+                Errandboy USA is a premium U.S.-based logistics and concierge
+                partner for customers who value reliability, speed, and
+                personalized service.
               </p>
               <p>
-                From grocery shopping to administrative errands, our dedicated
-                team ensures that every task we are assigned is carried out with
-                care and professionally handled. By leveraging technology and a
-                commitment to excellence, Errandboy Nigeria simplifies your
-                life, saving you time and reducing stress.
+                We specialize in U.S. vehicle sourcing, airport pickup
+                coordination, and high-touch concierge support for clients
+                arriving in the United States or managing cross-border
+                logistics.
               </p>
               <p>
-                In a world where every minute counts, they stand as a trusted
-                helping hand—making daily challenges effortless so you can focus
-                on what truly matters.
+                Whether you need a car sourced from a U.S. auction, hands-free
+                airport arrival coordination, or tailored concierge assistance,
+                our Texas team delivers a professional, transparent process.
               </p>
               <p className="font-semibold text-gray-800">
-                Our mission is to offer a seamless experience that minimizes
-                stress and maximizes efficiency and to become the trusted
-                partner that helps restore balance in your life.
+                Our mission is to make premium American vehicle procurement and
+                logistical support effortless, so you can focus on your next
+                move.
               </p>
             </div>
           </div>
@@ -185,12 +183,22 @@ const ErrandBoyAboutPage = () => {
         transition={{ duration: 0.6 }}
       >
         <div className="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between text-center md:text-left">
-          <h2 className="text-2xl md:text-3xl font-semibold max-w-xl mb-6 md:mb-0">
-            We can be your great business partner and help you grow strongly.
-          </h2>
-          <button className="bg-white text-red-600 px-6 py-3 rounded-lg font-semibold hover:bg-red-100 transition">
-            Get A Quote Now
-          </button>
+          <div className="max-w-xl mb-6 md:mb-0">
+            <h2 className="text-2xl md:text-3xl font-semibold mb-3">
+              Airport pickup coordination, concierge support, and vehicle
+              sourcing all under one premium U.S. roof.
+            </h2>
+            <p className="text-sm text-white/90">
+              Speak with our team today and get tailored support for your next
+              vehicle import or arrival plan.
+            </p>
+          </div>
+          <Link
+            href="/services/concierge"
+            className="inline-block bg-white text-red-600 px-6 py-3 rounded-lg font-semibold hover:bg-red-100 transition"
+          >
+            Request Concierge Support
+          </Link>
         </div>
       </motion.section>
     </div>

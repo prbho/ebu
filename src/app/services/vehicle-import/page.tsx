@@ -1,5 +1,3 @@
-/* eslint-disable */
-
 "use client";
 
 import React from "react";
@@ -21,6 +19,7 @@ import {
   Star,
   Heart,
   Globe,
+  Search,
 } from "lucide-react";
 
 const VehicleImportPage = () => {
@@ -30,7 +29,7 @@ const VehicleImportPage = () => {
       icon: Search,
       title: "Vehicle Selection",
       description:
-        "Browse and select vehicles from USA auctions and dealerships",
+        "Browse and select vehicles from U.S. auctions and dealerships",
     },
     {
       icon: Gavel,
@@ -50,7 +49,7 @@ const VehicleImportPage = () => {
     {
       icon: Ship,
       title: "Shipping",
-      description: "Secure container shipping to Nigeria",
+      description: "Secure container shipping to international destinations",
     },
     {
       icon: Truck,
@@ -157,7 +156,7 @@ const VehicleImportPage = () => {
     {
       question: "How long does the import process take?",
       answer:
-        "The entire process typically takes 8-12 weeks from auction purchase to delivery in Nigeria, depending on shipping schedules and customs clearance.",
+        "The entire process typically takes 8-12 weeks from auction purchase to delivery, depending on destination, shipping schedules, and customs clearance.",
     },
     {
       question: "What costs are involved?",
@@ -177,7 +176,7 @@ const VehicleImportPage = () => {
     {
       question: "Do you handle customs clearance?",
       answer:
-        "Yes, we manage the entire customs clearance process in Nigeria, ensuring all duties are properly paid and documentation is complete.",
+        "Yes, we manage customs clearance for international shipments, ensuring duties and documentation are handled accurately.",
     },
     {
       question: "What payment methods do you accept?",
@@ -216,19 +215,17 @@ const VehicleImportPage = () => {
                   USA Vehicle Import Service
                 </span>
                 <h1 className="text-3xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight font-pt-serif">
-                  <span className="block">Bring Your Dream Car </span>
-                  from the USA to Nigeria
+                  <span className="block">Bring Your Dream Car</span>
+                  from the USA with premium export support
                 </h1>
                 <p className="text-gray-700 mb-8 text-lg max-w-2xl">
                   <span className="block">
-                    Errandboy USA helps customers in Nigeria and beyond access
+                    Errandboy USA helps international buyers access quality
                   </span>
                   <span className="block">
-                    quality vehicles from the United States through{" "}
+                    vehicles from U.S. auctions and dealerships through a
                   </span>
-                  <span className="block">
-                    a streamlined, stress-free process.
-                  </span>
+                  <span className="block">streamlined import experience.</span>
                 </p>
                 <div className="flex flex-wrap gap-4">
                   <Link href="/services/vehicle-import/form">
@@ -463,7 +460,8 @@ const VehicleImportPage = () => {
               How It Works
             </h2>
             <p className="text-gray-600 text-lg">
-              Six simple steps to get your vehicle from the USA to Nigeria
+              Six simple steps to get your vehicle from U.S. auctions to your
+              destination
             </p>
           </motion.div>
 
@@ -514,7 +512,7 @@ const VehicleImportPage = () => {
               Vehicles We Import
             </h2>
             <p className="text-gray-600 text-lg">
-              Popular vehicle categories Nigerians import from the USA
+              Popular U.S. vehicle categories for international buyers
             </p>
           </motion.div>
 
@@ -710,11 +708,11 @@ const VehicleImportPage = () => {
             className="max-w-3xl mx-auto space-y-6"
           >
             <h2 className="text-3xl font-bold text-white font-pt-serif">
-              Ready to Import Your Dream Vehicle?
+              Ready to import your next vehicle from the USA?
             </h2>
             <p className="text-xl mb-8 text-red-100">
-              Let us handle the stress while you focus on choosing your perfect
-              car
+              Let our Texas-based team manage bidding, inspection, shipping, and
+              delivery.
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
               <Link href="/services/vehicle-import/form">
@@ -745,7 +743,7 @@ const VehicleImportPage = () => {
               </div>
               <div className="flex items-center gap-3">
                 <Mail className="w-5 h-5" />
-                <span>imports@errandboynigeria.com</span>
+                <span>imports@errandboyusa.com</span>
               </div>
               <div className="flex items-center gap-3">
                 <Clock className="w-5 h-5" />
@@ -758,24 +756,5 @@ const VehicleImportPage = () => {
     </div>
   );
 };
-
-// Missing Search icon import
-const Search = (props: any) => (
-  <svg
-    {...props}
-    xmlns="http://www.w3.org/2000/svg"
-    width="24"
-    height="24"
-    viewBox="0 0 24 24"
-    fill="none"
-    stroke="currentColor"
-    strokeWidth="2"
-    strokeLinecap="round"
-    strokeLinejoin="round"
-  >
-    <circle cx="11" cy="11" r="8" />
-    <path d="m21 21-4.3-4.3" />
-  </svg>
-);
 
 export default VehicleImportPage;

@@ -5,63 +5,51 @@ import Image from "next/image";
 
 const HeroSection: React.FC = () => {
   return (
-    <section className="relative py-32 overflow-hidden">
-      {/* Background Image */}
-      <motion.div
-        className="absolute inset-0"
-        initial={{ scale: 1.1, opacity: 0 }}
-        animate={{ scale: 1, opacity: 1 }}
-        transition={{ duration: 1.5, ease: "easeOut" }}
-      >
+    <section className="relative overflow-hidden bg-slate-950 text-white">
+      <div className="absolute inset-0">
         <Image
-          width={1920}
-          height={1080}
-          src="/images/bqig4chkumdrijqxub8y.jpg"
-          alt="Moving company background"
-          className="w-full h-full object-cover"
+          src="/images/hero_ebu.png"
+          alt="Premium vehicle sourcing background"
+          fill
+          className="object-cover"
+          priority
         />
-        <div className="absolute inset-0 bg-opacity-30" />
-      </motion.div>
+        <div className="absolute inset-0 bg-slate-950/55" />
+      </div>
 
-      {/* Hero Content */}
-      <div className="container mx-auto px-4 relative z-10 item-center">
-        <div className="grid md:grid-cols-2 gap-12 items-center">
+      <div className="container mx-auto px-4 relative z-10 py-28 md:py-32">
+        <div className="max-w-3xl">
           <motion.div
-            className="text-black/80"
-            initial={{ opacity: 0, y: 40 }}
+            initial={{ opacity: 0, y: 32 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, ease: "easeOut" }}
+            transition={{ duration: 0.8 }}
           >
-            <motion.h1
-              className="text-3xl md:text-5xl font-bold mb-6 leading-tight font-pt-serif"
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.2 }}
-            >
-              Let&apos;s help take the stress off your shoulders.
-            </motion.h1>
+            <p className="text-sm uppercase tracking-[0.24em] text-slate-300 mb-4">
+              Premium U.S. Vehicle Sourcing & Auction Support
+            </p>
+            <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold leading-tight tracking-tight">
+              Source quality vehicles across the United States with confidence
+            </h1>
+            <p className="mt-6 max-w-2xl text-base leading-8 text-slate-200 sm:text-lg">
+              Errandboy USA LLC manages vehicle sourcing, auction bidding,
+              inspections, and delivery logistics, helping clients in Texas and
+              around the world buy with confidence.
+            </p>
 
-            <motion.p
-              className="text-gray-600 mb-8 text-lg"
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.4 }}
-            >
-              Our professional team of movers and packers are at your beck and
-              call.
-            </motion.p>
-
-            <Link href="/services" passHref>
-              <motion.button
-                className="bg-yellow-400 text-gray-800 px-8 py-3 rounded-lg font-semibold hover:bg-yellow-500 transition-colors shadow-lg inline-block text-center"
-                initial={{ opacity: 0, scale: 0.95 }}
-                animate={{ opacity: 1, scale: 1 }}
-                transition={{ duration: 0.4, delay: 0.6 }}
-                whileTap={{ scale: 0.95 }}
+            <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center">
+              <Link
+                href="/services/vehicle-import/form"
+                className="inline-flex w-full items-center justify-center rounded-2xl bg-red-600 px-8 py-4 text-sm font-semibold text-white shadow-lg transition hover:bg-red-700 sm:w-auto"
               >
-                LEARN MORE
-              </motion.button>
-            </Link>
+                Request a Vehicle
+              </Link>
+              <Link
+                href="/contact"
+                className="inline-flex w-full items-center justify-center rounded-2xl border border-slate-200 bg-white/95 px-8 py-4 text-sm font-semibold text-slate-950 transition hover:bg-white sm:w-auto"
+              >
+                Get Auction Assistance
+              </Link>
+            </div>
           </motion.div>
         </div>
       </div>

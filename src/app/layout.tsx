@@ -21,8 +21,9 @@ const ptSerif = PT_Serif({
 });
 
 export const metadata: Metadata = {
-  title: "ErrandBoy Nigera",
-  description: "Corporate and Personal Errand Services in Nigeria",
+  title: "Errandboy USA LLC | Vehicle Procurement & Auction Assistance",
+  description:
+    "Texas-based vehicle sourcing, auction bidding assistance, inspection coordination, and logistics for U.S. used car procurement.",
 };
 
 export default function RootLayout({

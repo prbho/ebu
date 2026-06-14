@@ -1,8 +1,7 @@
-/* eslint-disable */
-
 "use client";
 
 import React, { useState, useEffect } from "react";
+import type { LucideIcon } from "lucide-react";
 import {
   Phone,
   Mail,
@@ -35,12 +34,12 @@ import {
 } from "react-icons/fa";
 
 const support = [
-  {
-    name: "FAQ",
-    href: "/support/faq",
-    icon: HelpCircle,
-    description: "Find answers to common questions",
-  },
+  // {
+  //   name: "FAQ",
+  //   href: "/support/faq",
+  //   icon: HelpCircle,
+  //   description: "Find answers to common questions",
+  // },
   {
     name: "Contact Us",
     href: "/contact",
@@ -75,9 +74,11 @@ const Header = () => {
     pathname?.includes("/services/vehicle-import") ||
     pathname?.includes("/vehicle-import");
 
-  // Determine CTA based on section - ONLY THIS CHANGES
-  const ctaText = isUSASection ? "Start Your Import" : "Delegate an Errand";
-  const ctaHref = isUSASection ? "/services/vehicle-import/form" : "/delegate";
+  // Determine CTA based on section
+  const ctaText = isUSASection
+    ? "Start Your Import"
+    : "Schedule a Consultation";
+  const ctaHref = isUSASection ? "/services/vehicle-import/form" : "/contact";
 
   return (
     <>
@@ -104,15 +105,21 @@ const Header = () => {
             <div className="flex flex-wrap gap-6 items-center">
               <span className="flex items-center gap-2">
                 <Clock className="w-4 h-4" />
-                Mon - Fri / 8am - 5pm
+                Texas operations / 8am - 5pm CST
               </span>
               <span className="flex items-center gap-2">
                 <Mail className="w-4 h-4" />
                 <a
-                  href="mailto:info@errandboynigeria.com"
+                  href="mailto:info@errandboyusa.com"
                   className="hover:underline"
                 >
-                  info@errandboynigeria.com
+                  info@errandboyusa.com
+                </a>
+              </span>
+              <span className="flex items-center gap-2">
+                <Phone className="w-4 h-4" />
+                <a href="tel:+19567133491" className="hover:underline">
+                  +1 (956) 713-3491
                 </a>
               </span>
               {/* <span className="flex items-center gap-2">
@@ -125,7 +132,7 @@ const Header = () => {
             <div className="flex items-center space-x-4">
               <span className="text-sm">Follow us:</span>
               <a
-                href="https://facebook.com/errandboynigeria"
+                href="https://www.facebook.com/errandboyusa"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-red-200 transition-colors"
@@ -134,7 +141,7 @@ const Header = () => {
                 <FaFacebook className="w-4 h-4" />
               </a>
               <a
-                href="https://twitter.com/errandboynaija"
+                href="https://x.com/ErrandboyUSA"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-red-200 transition-colors"
@@ -143,7 +150,7 @@ const Header = () => {
                 <FaTwitter className="w-4 h-4" />
               </a>
               <a
-                href="https://www.instagram.com/errandboyng/"
+                href="https://www.instagram.com/errandboyusa/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-red-200 transition-colors"
@@ -162,7 +169,7 @@ const Header = () => {
               {/* Logo */}
               <Link href="/" className="flex items-center relative z-10">
                 <Image
-                  alt="Errandboy Nigeria"
+                  alt="Errandboy USA"
                   src="/logo.png"
                   width={isScrolled ? 130 : 150}
                   height={isScrolled ? 43 : 50}
@@ -437,22 +444,22 @@ const Header = () => {
                 {/* Contact Info */}
                 <div className="space-y-3 mb-6 pb-6 border-b border-gray-200">
                   <a
-                    href="tel:+2349098512546"
-                    className="flex items-center gap-3 text-gray-600 hover:text-red-600"
-                  >
-                    <Phone className="w-4 h-4" />
-                    <span className="text-sm">0909 851 2546</span>
-                  </a>
-                  <a
-                    href="mailto:info@errandboynigeria.com"
+                    href="mailto:info@errandboyusa.com"
                     className="flex items-center gap-3 text-gray-600 hover:text-red-600"
                   >
                     <Mail className="w-4 h-4" />
-                    <span className="text-sm">info@errandboynigeria.com</span>
+                    <span className="text-sm">info@errandboyusa.com</span>
+                  </a>
+                  <a
+                    href="tel:+19567133491"
+                    className="flex items-center gap-3 text-gray-600 hover:text-red-600"
+                  >
+                    <Phone className="w-4 h-4" />
+                    <span className="text-sm">+1 (956) 713-3491</span>
                   </a>
                   <div className="flex items-center gap-3 text-gray-600">
                     <Clock className="w-4 h-4" />
-                    <span className="text-sm">Mon - Fri / 8am - 5pm</span>
+                    <span className="text-sm">Mon - Fri / 8am - 5pm CST</span>
                   </div>
                 </div>
 
@@ -537,7 +544,7 @@ const Header = () => {
                   <Link
                     href={ctaHref}
                     onClick={() => setIsMenuOpen(false)}
-                    className="block w-full bg-gradient-to-r from-red-600 to-red-500 text-white text-center px-4 py-3 rounded-lg font-semibold hover:from-red-700 hover:to-red-600 transition-all duration-200 mt-6 flex items-center justify-center gap-2"
+                    className="flex w-full items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-red-600 to-red-500 px-4 py-3 text-center font-semibold text-white transition-all duration-200 hover:from-red-700 hover:to-red-600 mt-6"
                   >
                     {ctaText}
                     <ArrowRight className="w-4 h-4" />
@@ -546,7 +553,7 @@ const Header = () => {
                   {/* Social Links */}
                   <div className="flex items-center gap-4 pt-6 mt-6 border-t border-gray-200">
                     <a
-                      href="https://facebook.com/errandboynigeria"
+                      href="https://www.facebook.com/errandboyusa"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-gray-400 hover:text-red-600"
@@ -554,7 +561,7 @@ const Header = () => {
                       <FaFacebook className="w-5 h-5" />
                     </a>
                     <a
-                      href="https://twitter.com/errandboynaija"
+                      href="https://x.com/ErrandboyUSA"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-gray-400 hover:text-red-600"
@@ -562,7 +569,7 @@ const Header = () => {
                       <FaTwitter className="w-5 h-5" />
                     </a>
                     <a
-                      href="https://www.instagram.com/errandboyng/"
+                      href="https://www.instagram.com/errandboyusa/"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-gray-400 hover:text-red-600"
@@ -588,7 +595,7 @@ const NavLink = ({
 }: {
   href: string;
   children: React.ReactNode;
-  icon?: any;
+  icon?: LucideIcon;
 }) => {
   const pathname = usePathname();
   const isActive = pathname === href;
@@ -621,7 +628,7 @@ const MobileNavLink = ({
   href: string;
   children: React.ReactNode;
   onClick: () => void;
-  icon?: any;
+  icon?: LucideIcon;
   className?: string;
 }) => {
   return (

@@ -1,43 +1,23 @@
 "use client";
 
-import ServicesSection from "@/components/ServicesSection";
-import WhySection from "@/components/WhySection";
-import FeaturesSection from "@/components/FeaturesSection";
+import ContactSection from "@/components/ContactSection";
+import FeaturedVehiclesSection from "@/components/FeaturedVehiclesSection";
 import HeroSection from "@/components/HeroSection";
-import DelegateFormSection from "@/components/DelegateFormSection";
-import PackageTrackingSection from "@/components/PackageTrackingSection";
-import FAQSection from "@/components/FAQSection";
-import ReviewsSection from "@/components/reviewsSection";
-import CarImportSection from "@/components/CarImportSection";
+import ProcessSection from "@/components/ProcessSection";
+import ServicesSection from "@/components/ServicesSection";
+import TrustSection from "@/components/TrustSection";
+import WhySection from "@/components/WhySection";
 
 const ErrandBoyWebsite = () => {
   return (
     <div className="min-h-screen bg-white">
-      {/* Hero Section */}
       <HeroSection />
-
-      {/* Services Section */}
+      <TrustSection />
       <ServicesSection />
-
-      {/* Why Choose Us Section */}
+      <ProcessSection />
+      <FeaturedVehiclesSection />
       <WhySection />
-
-      {/* Features Section */}
-      <FeaturesSection />
-      {/* Car Import Section - Add this */}
-      <CarImportSection />
-
-      {/* Contact Form */}
-      <DelegateFormSection />
-
-      {/* Package Tracking */}
-      <PackageTrackingSection />
-
-      {/* Reviews Section */}
-      <ReviewsSection />
-
-      {/* FAQ Section */}
-      <FAQSection />
+      <ContactSection />
     </div>
   );
 };

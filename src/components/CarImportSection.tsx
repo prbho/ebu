@@ -30,7 +30,7 @@ const CarImportSection = () => {
     {
       icon: Ship,
       title: "Shipping",
-      description: "Secure shipping of vehicles to Nigeria",
+      description: "Secure shipping of vehicles to international destinations",
     },
   ];
 

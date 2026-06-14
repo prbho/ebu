@@ -217,35 +217,27 @@ export const serviceData = [
 
 export const services = [
   {
-    name: "Errand Running",
-    href: "/services/errand-running-service",
-    description: "Quick and reliable daily errands",
-  },
-  {
-    name: "Automobile Services",
-    href: "/services/automobile-services",
-    description: "Comprehensive automobile services",
-  },
-  {
-    name: "Custom Travel Solutions",
-    href: "/services/custom-travel-solutions",
-    description: "Tailored travel experiences",
-  },
-  {
-    name: "Vehicle Import (USA)",
+    name: "Used Vehicle Procurement",
     href: "/services/vehicle-import",
-    description: "Import vehicles from USA to Nigeria",
+    description: "Source premium used vehicles from U.S. auctions and dealers.",
     highlight: true,
   },
   {
-    name: "Personal Assistant",
-    href: "/services/personal-assistance",
-    description: "Discreet, reliable, and tailored support",
+    name: "Auction Bidding Assistance",
+    href: "/contact",
+    description: "Professional support for strategic auction bidding.",
   },
   {
-    name: "Property Management",
-    href: "/services/property-management",
-    description: "Expert care and oversight for your assets",
+    name: "Airport Pickup Coordination",
+    href: "/services/airport-pickup",
+    description:
+      "Streamlined airport pickup and handover logistics in the U.S.",
+  },
+  {
+    name: "Concierge Services",
+    href: "/services/concierge",
+    description:
+      "Premium concierge support for travel, customs, and transport planning.",
   },
 ];
 
